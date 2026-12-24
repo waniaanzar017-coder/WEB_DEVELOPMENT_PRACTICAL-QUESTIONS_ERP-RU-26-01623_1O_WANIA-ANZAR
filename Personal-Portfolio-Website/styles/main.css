@@ -1,0 +1,16 @@
+body { display: grid; grid-template-columns: 240px 1fr; margin: 0; font-family: "Trebuchet MS", sans-serif; background: linear-gradient(90deg, #581c87 240px, #faf5ff 240px); color: #3b0764; }
+aside { position: sticky; top: 0; height: 100vh; padding: 28px 20px; box-sizing: border-box; background: #581c87; color: #fff; text-align: center; }
+aside img { width: 110px; border-radius: 50%; }
+nav { display: flex; flex-direction: column; gap: 14px; margin-top: 20px; }
+nav a { color: #e9d5ff; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+main { padding: 24px 32px; max-width: 700px; }
+section { border-left: 4px solid #a855f7; padding-left: 18px; margin-bottom: 36px; }
+td { padding: 6px 16px 6px 0; vertical-align: top; }
+.bar { margin: 8px 0; padding: 8px 12px; background: #e9d5ff; border-radius: 6px; }
+
+@media (max-width: 640px) {
+  body { display: block; background: #faf5ff; }
+  aside { position: static; height: auto; }
+  main { padding: 20px; }
+}

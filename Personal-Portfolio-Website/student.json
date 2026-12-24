@@ -1,0 +1,8 @@
+{
+  "education": [
+    { "level": "B.Tech CSE", "place": "Rungta International Skills University, Bhilai (pursuing)" },
+    { "level": "Class 12", "place": "School Name, Year" },
+    { "level": "Class 10", "place": "School Name, Year" }
+  ],
+  "skills": ["HTML5", "CSS3", "JavaScript", "GitHub"]
+}
