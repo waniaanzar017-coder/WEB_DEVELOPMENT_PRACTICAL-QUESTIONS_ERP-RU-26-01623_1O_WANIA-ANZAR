@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rang Cultural Fest Entry</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Rang: Annual Cultural Fest</h1>
+    <p>A day of music, dance, art and drama on campus. Register to take part.</p>
+  </header>
+
+  <form>
+    <fieldset>
+      <legend>Your details</legend>
+      <p><label>Full name <input type="text" name="fullname" id="fullname" required></label></p>
+      <p><label>Email address <input type="email" name="email" id="email" required></label></p>
+      <p><label>Mobile number <input type="tel" name="mobile" id="mobile" pattern="[6-9][0-9]{9}" title="10-digit mobile number" required></label></p>
+      <p><label>Date of birth <input type="date" name="birthdate" id="birthdate" required></label></p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Choose a category</legend>
+      <label><input type="radio" name="category" value="singing" required> Singing</label>
+      <label><input type="radio" name="category" value="dance"> Dance</label>
+      <label><input type="radio" name="category" value="painting"> Painting</label>
+      <label><input type="radio" name="category" value="drama"> Drama</label>
+    </fieldset>
+
+    <p><label><input type="checkbox" name="agree" required> I agree to the terms and conditions of the event</label></p>
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+  </form>
+</body>
+</html>

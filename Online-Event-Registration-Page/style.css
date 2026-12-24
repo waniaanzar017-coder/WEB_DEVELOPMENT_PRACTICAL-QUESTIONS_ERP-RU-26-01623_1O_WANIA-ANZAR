@@ -1,0 +1,11 @@
+body { max-width: 520px; margin: 24px auto; padding: 0 16px; font-family: Georgia, serif; background: #fff7ed; color: #431407; }
+header { text-align: center; border-bottom: 4px double #c2410c; margin-bottom: 20px; }
+fieldset { border: 2px solid #fdba74; border-radius: 4px; margin-bottom: 16px; background: #fff; }
+legend { font-weight: bold; color: #c2410c; padding: 0 8px; }
+input:not([type="radio"], [type="checkbox"], [type="submit"], [type="reset"]) {
+  display: block; box-sizing: border-box; width: 100%; margin-top: 4px; padding: 8px;
+  border: 0; border-bottom: 2px solid #c2410c; background: #fffbf5; font: inherit;
+}
+fieldset > label { display: inline-block; margin: 6px 16px 6px 0; }
+input[type="submit"], input[type="reset"] { padding: 10px 28px; margin-right: 8px; border: 2px solid #c2410c; background: #c2410c; color: #fff; font: inherit; cursor: pointer; }
+input[type="reset"] { background: transparent; color: #c2410c; }
