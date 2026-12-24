@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Two Number Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calc">
+    <output id="display" aria-live="polite">0</output>
+    <input type="number" id="x" step="any" placeholder="Enter first number" aria-label="First number">
+    <input type="number" id="y" step="any" placeholder="Enter second number" aria-label="Second number">
+    <div id="keys">
+      <button data-op="sum">Add</button>
+      <button data-op="difference">Subtract</button>
+      <button data-op="product">Multiply</button>
+      <button data-op="quotient">Divide</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
